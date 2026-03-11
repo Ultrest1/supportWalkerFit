@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WalkerFit Tracker Support</title>
+  <style>
+    :root {
+      --bg: #f3efe6;
+      --card: #fffdf9;
+      --text: #1f2933;
+      --muted: #52606d;
+      --accent: #1d6f5f;
+      --border: #ddd5c7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #ece3d4 0%, var(--bg) 100%);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(31, 41, 51, 0.08);
+    }
+
+    h1, h2 {
+      margin-top: 0;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin-top: 28px;
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 40px; }
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>WalkerFit Tracker Support</h1>
+      <p class="meta">Support page for WalkerFit Tracker</p>
+
+      <p>
+        If you need help with WalkerFit Tracker, contact us using the email below.
+        We can help with subscriptions, purchase restoration, app access, and general questions.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Email:
+        <a href="mailto:ultrest12@gmail.com">ultrest12@gmail.com</a>
+      </p>
+
+      <h2>Common Help Topics</h2>
+      <ul>
+        <li>Subscription or billing questions</li>
+        <li>Restore purchases</li>
+        <li>Location permission issues</li>
+        <li>Activity tracking or route recording problems</li>
+      </ul>
+
+      <h2>Response Time</h2>
+      <p>
+        We aim to respond as soon as possible, typically within a few business days.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
